@@ -1,0 +1,86 @@
+{
+ "_leia": "Classificação da natureza do defeito a partir do texto livre de 'Defeito Relatado'. Cada palavra-chave é um radical casado no início de palavra (\\b), então 'engrenag' pega engrenagem e engrenagens, e 'lamina' não pega Termolaminadora. Cada categoria soma 1 ponto por radical encontrado; vence a maior pontuação, e empate é decidido pela ordem em 'desempate'. Cards cuja classificação automática estiver errada entram em 'fixados', pelo número do atendimento — o valor fixado sempre vence.",
+ "desempate": [
+  "Mecânica/tração",
+  "Eletrônica/controle",
+  "Corte/alinhamento",
+  "Preventiva/validação"
+ ],
+ "categorias": {
+  "Mecânica/tração": [
+   "rolo",
+   "rolet",
+   "cilindr",
+   "engrenag",
+   "correia",
+   "polia",
+   "guia metalica",
+   "tracao",
+   "puxar",
+   "trava",
+   "desgaste",
+   "barulho",
+   "ventoinha",
+   "alimentada torta",
+   "carro",
+   "girando em falso",
+   "traciona",
+   "tracion",
+   "movimentacao",
+   "nao passa",
+   "emperr",
+   "folgado"
+  ],
+  "Eletrônica/controle": [
+   "placa",
+   "motor",
+   "eletron",
+   "eletric",
+   "firmware",
+   "painel",
+   "touch",
+   "usb",
+   "wifi",
+   "wi-fi",
+   "camera",
+   "solenoide",
+   "capacitor",
+   "nao liga",
+   "nao conecta",
+   "conex",
+   "driver",
+   "sensor",
+   "display",
+   "variacao de forca",
+   "pendrive",
+   "luz vermelha",
+   "erro"
+  ],
+  "Corte/alinhamento": [
+   "desalinh",
+   "alinhament",
+   "corte irregular",
+   "ajuste de corte",
+   "calibra",
+   "cortando errado",
+   "corte errado",
+   "lamina",
+   "nao alinha",
+   "tort",
+   "corte torto"
+  ],
+  "Preventiva/validação": [
+   "preventiv",
+   "valida",
+   "revisao geral",
+   "manutencao geral"
+  ]
+ },
+ "fixados": {
+  "16832": "Corte/alinhamento",
+  "18516": "Preventiva/validação",
+  "20029": "Corte/alinhamento",
+  "21940": "Preventiva/validação"
+ },
+ "_teste": "Cards cujo título casa com /\\bteste?s?\\b/ ou começa com 'ZZ ' são tratados como cards de teste e ficam fora de todas as contas do painel."
+}

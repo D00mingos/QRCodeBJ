@@ -1,0 +1,14 @@
+{
+  "name": "bancada-sp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Painel da assistência técnica de São Paulo — Bannerjet Group",
+  "scripts": {
+    "fetch": "node build/fetch-notion.mjs",
+    "render": "node build/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "dev": "npm run render && npx --yes serve dist"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,46 @@
+{
+ "_leia": "Leitura escrita da semana. Os números do site se atualizam sozinhos; este texto não — ele é reescrito e commitado. 'semana' é a data em que foi escrito e aparece ao lado do título da seção.",
+ "semana": "2026-09-01",
+ "itens": [
+  {
+   "titulo": "Nenhum equipamento em trabalho está dentro do prazo",
+   "paragrafos": [
+    "Dos 10 aparelhos em diagnóstico ou manutenção, 6 já passaram dos 10 dias úteis e os outros 4 vencem em até dois dias. Não sobrou nenhum com folga. O mais atrasado é o Rodolfo 21468, com 11 dias úteis de atraso.",
+    "Isso não é fila grande — 10 aparelhos é pouco. É fila parada."
+   ],
+   "acao": "olhar os 6 estourados hoje e, para cada um, responder uma pergunta só: está esperando peça, esperando cliente, ou esperando bancada? A resposta muda quem precisa agir."
+  },
+  {
+   "titulo": "Metade da bancada ativa está esperando peça",
+   "paragrafos": [
+    "5 dos 10 em trabalho estão com Aguardando Peça marcado — Rodolfo 21468, Molski 19542, Vitor Hugo 21357, Florescer 22268 e Pagio 21094. Todos em Manutenção, entre 12 e 29 dias de casa. São exatamente os mesmos que aparecem no topo dos atrasados.",
+    "O campo Peça em estoque na filial está desmarcado nos 50 cards. Ou nenhuma peça está em estoque, ou ninguém marca — e essas duas situações pedem decisões opostas."
+   ],
+   "acao": "conferir quais dessas 5 peças já existem na filial antes de comprar de novo, e marcar o campo. Depois preencher Dt. Início Espera Peça nos cinco, para o painel passar a contar há quanto tempo cada um espera."
+  },
+  {
+   "titulo": "26 equipamentos prontos e não coletados, o mais antigo com 442 dias",
+   "paragrafos": [
+    "Esse é o maior grupo da base, bem maior que a bancada ativa. Aline 9853 (442 d), Mateus 9880 (432 d) e Rei das Capas 10550 (393 d) estão como Finalizado desde a migração.",
+    "Só que 21 desses 26 estão sem Dt. Finalizado, e os 14 já coletados estão todos sem Dt. Coletado. Então não dá para saber se são aparelhos ocupando espaço à espera do cliente, ou se o Status foi usado só para fechar card antigo."
+   ],
+   "acao": "definir o que Finalizado significa — reparado ou entregue — e separar o que está fisicamente na casa. Se estiver, é espaço de bancada ocupado por aparelho de mais de um ano."
+  },
+  {
+   "titulo": "A instrumentação nova está montada e vazia",
+   "paragrafos": [
+    "As 11 datas de etapa criadas nesta semana são exatamente o que faltava para separar espera de trabalho. Dez delas estão sem um único preenchimento; só Dt. Finalizado tem 12.",
+    "Enquanto ficarem vazias, o painel só sabe dizer há quantos dias o aparelho está na casa — não em que etapa ele travou nem por quanto tempo. É a diferença entre “29 dias” e “esperou peça por 21 dos 29 dias”."
+   ],
+   "acao": "ligar a automação nativa do Notion (⚡) em três primeiro — Dt. Diagnóstico, Dt. Início Espera Peça e Dt. Finalizado. Com essas três já dá para medir onde o tempo vai."
+  },
+  {
+   "titulo": "Técnico segue vazio nos 50 cards, e há 7 cards de teste na base",
+   "paragrafos": [
+    "Nenhum card tem técnico atribuído, e Horas Técnicas está vazio em 42 dos 50. Sem isso não há como saber carga por pessoa nem custo por aparelho — e são justamente os dois números que justificariam contratar ou não.",
+    "Os 7 cards ZZ TESTE e “Teste” já estão fora de todas as contas deste painel, mas continuam na base e vão aparecer em qualquer view do Notion."
+   ],
+   "acao": "atribuir técnico aos 10 em trabalho, que é o mínimo viável, e apagar os cards de teste agora que a fórmula de prazo já foi validada."
+  }
+ ]
+}
